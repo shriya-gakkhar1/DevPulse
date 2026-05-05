@@ -1,0 +1,160 @@
+.page {
+  min-height: 100vh;
+  background: #0a0a0f;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 36px 24px 48px;
+}
+
+.identityRow {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.identityLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.avatar[src] {
+  opacity: 1;
+}
+
+.username {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.status {
+  font-size: 12px;
+  color: #6b6b80;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6affd4;
+}
+
+.ghostButton {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #6b6b80;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border 0.2s ease, color 0.2s ease;
+}
+
+.ghostButton:hover {
+  border-color: rgba(124, 106, 255, 0.4);
+  color: #ffffff;
+}
+
+.rule {
+  width: 100%;
+  max-width: 720px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  margin: 20px 0 28px;
+}
+
+.statsGrid {
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.languagesSection {
+  width: 100%;
+  max-width: 720px;
+  margin-top: 32px;
+}
+
+.sectionLabel {
+  font-size: 12px;
+  color: #6b6b80;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.languageList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.emptyState {
+  font-size: 13px;
+  color: #6b6b80;
+}
+
+.footerRule {
+  width: 100%;
+  max-width: 720px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  margin: 40px 0 16px;
+}
+
+.footer {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #6b6b80;
+}
+
+.footerBrand {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.footerLink {
+  color: #7c6aff;
+  text-decoration: none;
+}
+
+.footerLink:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 760px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .identityRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

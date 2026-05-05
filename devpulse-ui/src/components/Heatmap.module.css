@@ -1,0 +1,94 @@
+.section {
+  width: 100%;
+  max-width: 720px;
+  margin-top: 32px;
+}
+
+.sectionLabel {
+  font-size: 12px;
+  color: #6b6b80;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.grid {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding-bottom: 6px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cell {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.12s ease, border 0.12s ease;
+}
+
+.cell:hover,
+.cell:focus-visible {
+  border-color: rgba(124, 106, 255, 0.6);
+  transform: scale(1.2);
+  z-index: 2;
+}
+
+.cell::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  left: 50%;
+  bottom: 150%;
+  transform: translateX(-50%);
+  background: #111118;
+  color: #ffffff;
+  font-size: 11px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.12s ease;
+}
+
+.cell[data-row="0"]::after,
+.cell[data-row="1"]::after {
+  top: 150%;
+  bottom: auto;
+}
+
+.cell:hover::after,
+.cell:focus-visible::after {
+  opacity: 1;
+}
+
+.lvl0 {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.lvl1 {
+  background: rgba(124, 106, 255, 0.25);
+}
+
+.lvl2 {
+  background: rgba(124, 106, 255, 0.5);
+}
+
+.lvl3 {
+  background: rgba(106, 255, 212, 0.6);
+}
+
+.lvl4 {
+  background: rgba(106, 255, 212, 0.9);
+}

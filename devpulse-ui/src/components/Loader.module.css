@@ -1,0 +1,77 @@
+.container {
+  min-height: 100vh;
+  background: #0a0a0f;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.heading {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mono {
+  color: #ffffff;
+}
+
+.cursor {
+  color: #7c6aff;
+  animation: blink 1s steps(2, start) infinite;
+}
+
+.subheading {
+  font-size: 12px;
+  color: #6b6b80;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scanTrack {
+  width: 280px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+
+.scanLine {
+  position: absolute;
+  height: 100%;
+  width: 80px;
+  left: -80px;
+  background: #7c6aff;
+  animation: scan 1.4s ease-in-out infinite;
+}
+
+@keyframes scan {
+  0% {
+    left: -80px;
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    left: 280px;
+    opacity: 0.2;
+  }
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,82 @@
+.wrapper {
+  width: 100%;
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.controls {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.input {
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+  background: #111118;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input:focus {
+  border-color: rgba(124, 106, 255, 0.6);
+  box-shadow: 0 0 0 3px rgba(124, 106, 255, 0.18);
+}
+
+.button {
+  background: #7c6aff;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.button:hover {
+  background: #8f7cff;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.examples {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.chip {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: transparent;
+  color: #6b6b80;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border 0.2s ease, color 0.2s ease;
+}
+
+.chip:hover {
+  border-color: rgba(124, 106, 255, 0.45);
+  color: #ffffff;
+}
+
+.error {
+  color: #ff8282;
+  font-size: 12px;
+}

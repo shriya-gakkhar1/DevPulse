@@ -1,0 +1,73 @@
+.app {
+  min-height: 100vh;
+  background: #0a0a0f;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px 32px;
+  position: relative;
+}
+
+.brand {
+  position: absolute;
+  top: 28px;
+  left: 32px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 14px;
+  color: #ffffff;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brandDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #7c6aff;
+  box-shadow: 0 0 12px rgba(124, 106, 255, 0.45);
+}
+
+.hero {
+  max-width: 680px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.title {
+  font-size: 46px;
+  line-height: 1.1;
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: #6b6b80;
+  font-size: 16px;
+}
+
+.stack {
+  margin-top: 56px;
+  font-size: 12px;
+  color: #6b6b80;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 720px) {
+  .brand {
+    left: 20px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+}

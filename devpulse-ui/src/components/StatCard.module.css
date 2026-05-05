@@ -1,0 +1,42 @@
+.card {
+  background: #111118;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  padding: 16px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border 0.2s ease;
+}
+
+.card:hover {
+  border-color: rgba(124, 106, 255, 0.3);
+}
+
+.label {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #6b6b80;
+}
+
+.value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.highlight {
+  color: #6affd4;
+  text-shadow: 0 0 14px rgba(106, 255, 212, 0.3);
+}
+
+.muted {
+  color: #6b6b80;
+}
+
+.unit {
+  font-size: 12px;
+  color: #6b6b80;
+}

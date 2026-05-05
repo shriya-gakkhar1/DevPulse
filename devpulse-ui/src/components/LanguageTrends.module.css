@@ -1,0 +1,46 @@
+.section {
+  width: 100%;
+  max-width: 720px;
+  margin-top: 32px;
+}
+
+.sectionLabel {
+  font-size: 12px;
+  color: #6b6b80;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.trendGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.trendColumn {
+  background: #111118;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.trendTitle {
+  font-size: 12px;
+  color: #ffffff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.empty {
+  font-size: 12px;
+  color: #6b6b80;
+}
+
+@media (max-width: 760px) {
+  .trendGrid {
+    grid-template-columns: 1fr;
+  }
+}
