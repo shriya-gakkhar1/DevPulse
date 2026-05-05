@@ -88,5 +88,4 @@ Response:
 }
 ```
 
-## Architecture
-(Placeholder for diagram)
+
