@@ -86,8 +86,6 @@ Response:
   "current_streak": 1,
   "max_streak": 2
 }
-```<img width="899" height="599" alt="Screenshot 2026-05-05 200837" src="https://github.com/user-attachments/assets/c1d4d1b0-0570-44e4-b33d-e31b1dc554f2" />
-<img width="999" height="598" alt="Screenshot 2026-05-05 200848" src="https://github.com/user-attachments/assets/54cff4e1-062f-4519-aaf2-2c4008655ab3" />
-<img width="946" height="596" alt="Screenshot 2026-05-05 200900" src="https://github.com/user-attachments/assets/170487b6-fcb5-4eae-87f2-a96c50c63c44" />
+
 
 
